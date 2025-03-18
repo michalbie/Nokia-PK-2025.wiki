@@ -1,0 +1,1 @@
+Ci, testy, pliki konfiguracyjne, tablica przygotowana z taskami
